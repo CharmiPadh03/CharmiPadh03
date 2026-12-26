@@ -1,94 +1,89 @@
-# Charmi Padh
+<p align="center">
+<a href="https://charmipadh.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Charmi Padh, machine learning researcher and engineer. I build vision systems and test them on data they have never seen. 4 published papers, 2 under review, 3 research roles."></picture></a>
+</p>
 
-**AI/ML Developer · Researcher · 2x Published Author**
+<p align="center">
+<a href="https://charmipadh.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" width="158" alt="Portfolio"></picture></a>
+<a href="https://scholar.google.com/citations?user=v6bOJ5wAAAAJ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-google-scholar-dark.svg"><img src="assets/link-google-scholar-light.svg" width="158" alt="Google Scholar"></picture></a>
+<a href="https://orcid.org/0009-0009-0701-955X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-orcid-dark.svg"><img src="assets/link-orcid-light.svg" width="158" alt="ORCID"></picture></a>
+<a href="https://www.linkedin.com/in/charmi-padh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="158" alt="LinkedIn"></picture></a>
+<a href="mailto:charmi.padh030206@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="158" alt="Email"></picture></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-charmipadh.me-1a1b27?style=flat-square&logo=firefox&logoColor=70a5fd)](https://charmipadh.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-charmi--padh-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charmi-padh)
-[![Email](https://img.shields.io/badge/Email-contact-bf91f3?style=flat-square&logo=gmail&logoColor=white)](mailto:charmi.padh030206@gmail.com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
-![CompEng](https://img.shields.io/badge/B.E._Computer_Engineering-KSV-70a5fd?style=flat-square)
-![CPI](https://img.shields.io/badge/CPI-8.35%2F10-38bdae?style=flat-square)
-![Location](https://img.shields.io/badge/Gandhinagar-India-bf91f3?style=flat-square&logo=googlemaps&logoColor=white)
-![Focus](https://img.shields.io/badge/Focus-CV_·_Deep_Learning_·_Offline_RL-1f6feb?style=flat-square)
+## About me
 
----
+I'm a Computer Engineering undergraduate at KSV in Gandhinagar, India, working on **computer vision and deep learning**. I care most about how models behave on data they weren't trained on, because that's what decides whether they are useful outside the lab.
 
-## Tech Stack
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glance-1-dark.svg"><img src="assets/glance-1-light.svg" width="200" alt="4 papers. Published, 2025 to 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glance-2-dark.svg"><img src="assets/glance-2-light.svg" width="200" alt="2 under review. Deepfakes, drug safety"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glance-3-dark.svg"><img src="assets/glance-3-light.svg" width="200" alt="2 internships. Reliance and IPR"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/glance-4-dark.svg"><img src="assets/glance-4-light.svg" width="200" alt="₹69k grant. For SecurePark"></picture>
+</p>
 
-![stack 1](https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,fastapi,nodejs,express,react,vite,ts,js,tailwind,html,css&theme=dark&perline=15)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
-![stack 2](https://skillicons.dev/icons?i=cpp,c,java,mysql,postgres,git,github,postman&theme=dark&perline=15)
+## Research
 
----
+<p align="center">
+<a href="https://doi.org/10.1109/AIMV66517.2025.11203522"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-trafficeye-dark.svg"><img src="assets/paper-trafficeye-light.svg" width="402" alt="TrafficEye. Intelligent traffic optimization using deep learning. IEEE Xplore, AIMV 2025. Published"></picture></a>
+<a href="https://doi.org/10.1109/CICON71191.2026.11822839"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-securesamvaad-dark.svg"><img src="assets/paper-securesamvaad-light.svg" width="402" alt="SecureSamvaad. Multimodal fusion approach for real-time telecom fraud detection. IEEE Xplore, CICON 2026. Published"></picture></a>
+<a href="https://doi.org/10.1109/CICON71191.2026.11823076"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-securepark-dark.svg"><img src="assets/paper-securepark-light.svg" width="402" alt="SecurePark. Real-time edge AI and IoT based vehicle parking ecosystem. IEEE Xplore, CICON 2026. Published"></picture></a>
+<a href="https://doi.org/10.1007/978-981-95-6276-3_7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-quantum-simulation-tools-dark.svg"><img src="assets/paper-quantum-simulation-tools-light.svg" width="402" alt="Quantum Simulation Tools. A comprehensive survey of quantum simulation platforms. Springer, SCI series, 2026. Published"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-deepfake-detection-dark.svg"><img src="assets/paper-deepfake-detection-light.svg" width="402" alt="Deepfake Detection. A survey and case-based analysis of face-swapping detection. Survey paper. Under review"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/paper-pharmaadr-ai-dark.svg"><img src="assets/paper-pharmaadr-ai-light.svg" width="402" alt="PharmaADR-AI. Explainable ensemble learning for adverse drug reactions. Research paper. Under review"></picture>
+</p>
 
-## Experience
-
-**Reliance Industries** — AI/ML Intern · *2025* — CNN-LSTM refractory lifespan prediction (IP21 + LIMS).
-
-**Institute for Plasma Research (IPR)** — AI/ML Project Intern · *2025–26* — offline RL for data-constrained decision-making.
-
-**Students Research Lab (KSV)** — Student Researcher · *2025–* — interdisciplinary AI/ML research.
-
----
-
-## Research & Publications
-
-![Published](https://img.shields.io/badge/Published-2-238636?style=flat-square) ![Accepted](https://img.shields.io/badge/Accepted-2-1f6feb?style=flat-square) ![Under Review](https://img.shields.io/badge/Under%20Review-2-9e6a03?style=flat-square)
-
-![P](https://img.shields.io/badge/-238636?style=flat-square) **TrafficEye** — Intelligent Traffic Optimization · *IEEE Xplore, AIMV 2025*
-
-![P](https://img.shields.io/badge/-238636?style=flat-square) **Quantum Simulation Tools** — A Survey · *Springer, Studies in Comp. Intelligence*
-
-![A](https://img.shields.io/badge/-1f6feb?style=flat-square) **SecurePark** — Edge AI + IoT Parking Ecosystem · *ICCI 2026*
-
-![A](https://img.shields.io/badge/-1f6feb?style=flat-square) **SecureSamvaad** — Multimodal Telecom Fraud Detection · *ICCI 2026*
-
-![R](https://img.shields.io/badge/-9e6a03?style=flat-square) **Deepfake Detection** — Survey & Case Analysis · *MDPI, MTAP*
-
-![R](https://img.shields.io/badge/-9e6a03?style=flat-square) **PharmaADR-AI** — Explainable Ensemble ML · *Elsevier, Comp. Toxicology*
-
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
 ## Projects
 
-**Intelligent Traffic Optimization** — 71% acc, 1.4 ms inference
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB) ![YOLOv5s](https://img.shields.io/badge/YOLOv5s-111111?style=flat-square)
+<p align="center">
+<a href="https://github.com/CharmiPadh03/TrafficEye"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-traffic-density-dark.svg"><img src="assets/project-traffic-density-light.svg" width="402" alt="Traffic density. Real-time vehicle detection and density analysis on Indian roads. YOLOv5, FastAPI, React"></picture></a>
+<a href="https://github.com/CharmiPadh03/Prompt-Injection-Prevention-Application"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-prompt-injection-guard-dark.svg"><img src="assets/project-prompt-injection-guard-light.svg" width="402" alt="Prompt-Injection Guard. A trained guard model that blocks injection attempts before they reach the LLM. DistilBERT, FastAPI, Node.js, React"></picture></a>
+<a href="https://voicescript-studio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-voicescript-studio-dark.svg"><img src="assets/project-voicescript-studio-light.svg" width="402" alt="VoiceScript Studio. Turns audio and video into structured transcripts and translations. FastAPI, React"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-parkvue-dark.svg"><img src="assets/project-parkvue-light.svg" width="402" alt="ParkVue. Parking analysis on a hexagonal grid, with explainable predictions. Python, Uber H3, explainable AI"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-entropy-dark.svg"><img src="assets/project-entropy-light.svg" width="402" alt="Entropy. A fraud detection system built for InnovAItion 2025. XGBoost, LSTM"></picture>
+<a href="https://github.com/CharmiPadh03/Portfolio.admin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-portos-dark.svg"><img src="assets/project-portos-light.svg" width="402" alt="PortOS. A portfolio platform with its own admin dashboard. Node.js, React"></picture></a>
+</p>
 
-**Prompt-Injection-Prevention** — 98.32% accuracy
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![ViT](https://img.shields.io/badge/ViT-5C3EE8?style=flat-square)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
-**VoiceScript Studio** — voice-to-content platform
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+## Journey
 
-**ParkVue** — H3 indexing, 0.68 precision
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Uber H3](https://img.shields.io/badge/Uber_H3-000000?style=flat-square&logo=uber&logoColor=white) ![XAI](https://img.shields.io/badge/XAI-9e6a03?style=flat-square)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="100%" alt="Journey: started B.E. in 2023, Tic-Tech-Toe finalist in 2024, Reliance Industries intern in May 2025, TrafficEye published in August 2025, Institute for Plasma Research intern 2025 to 2026, ANRF AISE Hack finalist in 2026, two papers published at CICON in October 2026."></picture>
+</p>
 
-**Entropy** — fraud detection, 4th / 185 teams
-![XGBoost](https://img.shields.io/badge/XGBoost-1f6feb?style=flat-square) ![LSTM](https://img.shields.io/badge/LSTM-EE4C2C?style=flat-square)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
-**PortOS** — portfolio platform + admin dashboard
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+## Experience
 
----
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/role-plasma-research-ipr-dark.svg"><img src="assets/role-plasma-research-ipr-light.svg" width="266" alt="Plasma Research (IPR). AI/ML project intern. 2025–26. Offline reinforcement learning for decisions with limited data"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/role-reliance-industries-dark.svg"><img src="assets/role-reliance-industries-light.svg" width="266" alt="Reliance Industries. AI/ML intern. 2025. CNN-LSTM models that predict refractory brick lifespan"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/role-students-research-lab-dark.svg"><img src="assets/role-students-research-lab-light.svg" width="266" alt="Students Research Lab. Student researcher, KSV. 2025–present. Interdisciplinary AI and ML research"></picture>
+</p>
 
-## Achievements
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
-![Hackathon](https://img.shields.io/badge/4th_Runner--Up-InnovAItion_2025_·_185_teams-1f6feb?style=flat-square)
-![Finalist](https://img.shields.io/badge/Finalist-ANRF_AISE_Hack_2026_·_IBM_×_IIITH-70a5fd?style=flat-square)
-![Finalist](https://img.shields.io/badge/Finalist-Tic--Tech--Toe_2024-70a5fd?style=flat-square)
-![Grant](https://img.shields.io/badge/Research_Grant-Rs._69%2C017-238636?style=flat-square)
-![Grant](https://img.shields.io/badge/Conference_Grant-Rs._2%2C500-238636?style=flat-square)
-![NPTEL](https://img.shields.io/badge/NPTEL-Elite-bf91f3?style=flat-square)
+## Tools
 
----
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="Tools: PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, XGBoost, Python, C++, C, Java, TypeScript, JavaScript, FastAPI, Node.js, Express, React, Vite, Tailwind CSS, PostgreSQL, MySQL, Git, GitHub, Postman."></picture>
+</p>
 
-## GitHub Stats
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" width="100%" alt=""></picture>
 
-![stats](https://github-readme-stats.vercel.app/api?username=CharmiPadh03&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1a1b27&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9)
-![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CharmiPadh03&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=70a5fd&text_color=c9d1d9&langs_count=8)
+## Recognition
 
-![streak](https://streak-stats.demolab.com?user=CharmiPadh03&theme=tokyonight&hide_border=true&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=70a5fd&sideLabels=70a5fd)
-
-![activity](https://github-readme-activity-graph.vercel.app/graph?username=CharmiPadh03&theme=tokyo-night&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&hide_border=true&area=true)
-
-![trophies](https://github-profile-trophy.vercel.app/?username=CharmiPadh03&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-1-dark.svg"><img src="assets/award-1-light.svg" width="266" alt="Fourth runner-up. InnovAItion 2025, out of 185 teams"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-2-dark.svg"><img src="assets/award-2-light.svg" width="266" alt="Finalist. ANRF AISE Hack 2026, IBM and IIITH"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-3-dark.svg"><img src="assets/award-3-light.svg" width="266" alt="Finalist. Tic-Tech-Toe 2024"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-4-dark.svg"><img src="assets/award-4-light.svg" width="266" alt="₹69,017 grant. KSV research grant, for SecurePark"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-5-dark.svg"><img src="assets/award-5-light.svg" width="266" alt="₹2,500 grant. Conference grant, for TrafficEye"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/award-6-dark.svg"><img src="assets/award-6-light.svg" width="266" alt="NPTEL Elite. Certified course, SWAYAM"></picture>
+</p>
